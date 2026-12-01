@@ -16,7 +16,7 @@ The rest of this page is for building such a folder yourself. After the conversi
 
 ## Converting from the original release
 
-No download is performed by installing this package. Review [the model license](../licenses/LicenseRef-bilibili.txt), [NOTICE](../NOTICE.md) and each upstream model card first. The commands below obtain models only when you run them yourself. Converted weights retain the original terms; do not treat the source MIT license as permission to redistribute every asset.
+No download is performed by installing this package. Review [the model license](../licenses/LicenseRef-bilibili.txt), [NOTICE](../NOTICE) and each upstream model card first. The commands below obtain models only when you run them yourself. Converted weights retain the original terms; do not treat the source MIT license as permission to redistribute every asset.
 
 Use a separate conversion environment on Apple Silicon:
 

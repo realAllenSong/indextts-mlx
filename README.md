@@ -130,7 +130,7 @@ toolkit for macOS, uses this folder for its IndexTTS voices.
 
 The code is MIT ([LICENSE](LICENSE)), as in the projects it builds on. Files adapted from IndexTTS keep
 the bilibili terms, CAMPPlus code is Apache-2.0, and BigVGAN and Amphion code are MIT; see
-[NOTICE.md](NOTICE.md). The model weights are not in this repository; the published folder is governed by the
+[NOTICE](NOTICE). The model weights are not in this repository; the published folder is governed by the
 [bilibili Model Use License Agreement](licenses/LicenseRef-bilibili.txt).
 
 ## Acknowledgments

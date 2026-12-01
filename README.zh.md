@@ -107,7 +107,7 @@ sf.write("speech.wav", audio, tts.sample_rate)
 
 ## 许可
 
-代码是 MIT（[LICENSE](LICENSE)），与它所基于的项目一致。改编自 IndexTTS 的文件保留 bilibili 条款，CAMPPlus 代码是 Apache-2.0，BigVGAN 和 Amphion 代码是 MIT，详见 [NOTICE.md](NOTICE.md)。仓库里不包含模型权重；发布的模型文件夹受 [bilibili 模型使用许可协议](licenses/LicenseRef-bilibili.txt)约束。
+代码是 MIT（[LICENSE](LICENSE)），与它所基于的项目一致。改编自 IndexTTS 的文件保留 bilibili 条款，CAMPPlus 代码是 Apache-2.0，BigVGAN 和 Amphion 代码是 MIT，详见 [NOTICE](NOTICE)。仓库里不包含模型权重；发布的模型文件夹受 [bilibili 模型使用许可协议](licenses/LicenseRef-bilibili.txt)约束。
 
 ## 致谢
 
