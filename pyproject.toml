@@ -49,7 +49,7 @@ japanese = [
 # Optional CPU reference/parity backend, combined with native for 2.5.
 reference = [
     "torch>=2.10,<2.11",
-    "torchaudio>=2.10,<2.11",
+    "torchaudio>=2.10,<2.12",
     "transformers>=4.52.1,<6",
     "safetensors>=0.4.0",
 ]
@@ -57,12 +57,12 @@ convert = [
     "safetensors>=0.4.0",
     "omegaconf>=2.3.0",
     "torch>=2.10,<2.11",
-    "torchaudio>=2.10,<2.11",
+    "torchaudio>=2.10,<2.12",
     "einops>=0.8.0",
 ]
 v2 = [
     "torch>=2.10,<2.11",
-    "torchaudio>=2.10,<2.11",
+    "torchaudio>=2.10,<2.12",
     "transformers>=4.40.0",
     "safetensors>=0.4.0",
     "omegaconf>=2.3.0",
@@ -72,7 +72,7 @@ v2 = [
 ]
 v25 = [
     "torch>=2.10,<2.11",
-    "torchaudio>=2.10,<2.11",
+    "torchaudio>=2.10,<2.12",
     "transformers>=4.52.1,<6",
     "safetensors>=0.4.0",
     "omegaconf>=2.3.0",
@@ -95,13 +95,13 @@ qwen = [
 ]
 emotion2vec = [
     "torch>=2.10,<2.11",
-    "torchaudio>=2.10,<2.11",
+    "torchaudio>=2.10,<2.12",
     "funasr>=1.1.16",
     "modelscope>=1.17.0",
 ]
 library = [
     "torch>=2.10,<2.11",
-    "torchaudio>=2.10,<2.11",
+    "torchaudio>=2.10,<2.12",
     "transformers>=4.40.0",
     "funasr>=1.1.16",
     "modelscope>=1.17.0",
@@ -116,7 +116,7 @@ dev = [
     "pytest-cov>=4.0.0",
     "ruff>=0.1.0",
     "torch>=2.10,<2.11",
-    "torchaudio>=2.10,<2.11",
+    "torchaudio>=2.10,<2.12",
     "transformers>=4.40.0",
     "safetensors>=0.4.0",
 ]
