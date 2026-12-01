@@ -1,0 +1,28 @@
+{
+ "machine": "Apple M3 Max, 36 GB, macOS 15",
+ "date": "2026-12-01",
+ "reference": "facebook/w2v-bert-2.0 full, float32",
+ "metric": "output of hidden_states[17] on four reference voices",
+ "trimmed_float32": {
+  "rel_max_diff": 0.0,
+  "cosine": 1.0
+ },
+ "trimmed_float16": {
+  "bestie-zh": {
+   "rel_max_diff": 0.104,
+   "cosine": 0.999968
+  },
+  "business-explainer-zh": {
+   "rel_max_diff": 0.00292,
+   "cosine": 0.999999
+  },
+  "calm-explainer-zh": {
+   "rel_max_diff": 0.015,
+   "cosine": 0.999999
+  },
+  "calm-male-zh": {
+   "rel_max_diff": 0.00131,
+   "cosine": 0.999999
+  }
+ }
+}

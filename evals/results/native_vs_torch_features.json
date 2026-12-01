@@ -1,0 +1,71 @@
+{
+ "warm-female-zh": {
+  "spk_cond_emb": {
+   "rel_max": 3.5612228753524326e-05,
+   "cosine": 0.9999999998483118
+  },
+  "ref_mel": {
+   "rel_max": 2.1619961337545e-05,
+   "cosine": 0.9999999999995965
+  },
+  "style": {
+   "rel_max": 5.8942735518089e-06,
+   "cosine": 0.9999999999837473
+  },
+  "prompt_condition": {
+   "rel_max": 3.321042515075069e-05,
+   "cosine": 0.9999999999406596
+  },
+  "waveform": {
+   "samples_mlx": 151296,
+   "samples_torch": 151296,
+   "max_abs_diff": 0.000152587890625
+  }
+ },
+ "emperor-zh": {
+  "spk_cond_emb": {
+   "rel_max": 1.593598846164387e-05,
+   "cosine": 0.9999999999596557
+  },
+  "ref_mel": {
+   "rel_max": 2.8578109813996265e-05,
+   "cosine": 0.999999999999238
+  },
+  "style": {
+   "rel_max": 6.608992475697104e-06,
+   "cosine": 0.9999999999778998
+  },
+  "prompt_condition": {
+   "rel_max": 8.806855772056234e-06,
+   "cosine": 0.9999999999863368
+  },
+  "waveform": {
+   "samples_mlx": 127488,
+   "samples_torch": 127488,
+   "max_abs_diff": 0.00030517578125
+  }
+ },
+ "energetic-female-en": {
+  "spk_cond_emb": {
+   "rel_max": 1.4911228927571102e-05,
+   "cosine": 0.9999999999631276
+  },
+  "ref_mel": {
+   "rel_max": 4.199739616143799e-05,
+   "cosine": 0.9999999999971292
+  },
+  "style": {
+   "rel_max": 7.1854152038950276e-06,
+   "cosine": 0.9999999999773059
+  },
+  "prompt_condition": {
+   "rel_max": 1.946801921329341e-05,
+   "cosine": 0.9999999999781666
+  },
+  "waveform": {
+   "samples_mlx": 132096,
+   "samples_torch": 132096,
+   "max_abs_diff": 0.001190185546875
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "machine": "Apple M3 Max, 36 GB, macOS 15",
+ "date": "2026-12-01",
+ "recognizer": "ThunderTalk Qwen3-ASR 0.6B (tuned)",
+ "speaker_similarity": "CAM++ zh/en (3D-Speaker) cosine to the reference clip",
+ "w2v_float32": {
+  "zh1": {
+   "err": 0,
+   "sim": 0.938
+  },
+  "zh2": {
+   "err": 0,
+   "sim": 0.953
+  },
+  "en1": {
+   "err": 0,
+   "sim": 0.773
+  },
+  "en2": {
+   "err": 0,
+   "sim": 0.877
+  }
+ },
+ "w2v_float16": {
+  "zh1": {
+   "err": 0,
+   "sim": 0.938
+  },
+  "zh2": {
+   "err": 0,
+   "sim": 0.953
+  },
+  "en1": {
+   "err": 0,
+   "sim": 0.777
+  },
+  "en2": {
+   "err": 0,
+   "sim": 0.88
+  }
+ }
+}

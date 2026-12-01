@@ -1,0 +1,27 @@
+{
+ "machine": "Apple M3 Max, 36 GB, macOS 15",
+ "date": "2026-12-01",
+ "set": "12 Chinese + 12 English lines + one long paragraph each, fixed voices and seed, no retries",
+ "recognizers": [
+  "ThunderTalk Qwen3-ASR 0.6B (tuned)",
+  "Fun-ASR-Nano (zh) / Parakeet TDT 0.6B v2 (en)"
+ ],
+ "8bit": {
+  "zh_err": 0.005,
+  "en_err": 0.019,
+  "zh_err_independent": 0.001,
+  "en_err_independent": 0.021,
+  "speaker_similarity": 0.875,
+  "utmos": 3.78
+ },
+ "fp32": {
+  "zh_err": 0.001,
+  "en_err": 0.019,
+  "zh_err_independent": 0.005,
+  "en_err_independent": 0.021,
+  "speaker_similarity": 0.875,
+  "utmos": 3.8
+ },
+ "blind_listening": "no difference heard on 10 A/B pairs",
+ "note": "measured with the PyTorch reference front end in both; only the GPT/decoder precision differs"
+}

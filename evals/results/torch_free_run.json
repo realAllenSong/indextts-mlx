@@ -1,0 +1,34 @@
+{
+ "machine": "Apple M3 Max, 36 GB, macOS 15",
+ "date": "2026-12-01",
+ "command": "python evals/torch_free_run.py IndexTTS-2.5-MLX --voices VOICES",
+ "blocked_imports": [
+  "torch",
+  "torchaudio",
+  "transformers",
+  "librosa"
+ ],
+ "reference_backend": "mlx",
+ "lines": {
+  "zh1": {
+   "audio_s": 5.94,
+   "took_s": 5.47
+  },
+  "zh2": {
+   "audio_s": 8.19,
+   "took_s": 5.91
+  },
+  "en1": {
+   "audio_s": 4.03,
+   "took_s": 3.24
+  },
+  "en2": {
+   "audio_s": 5.11,
+   "took_s": 4.61
+  }
+ },
+ "total_audio_s": 23.27,
+ "total_took_s": 19.23,
+ "peak_mlx_gb": 5.79,
+ "torch_loaded": false
+}
