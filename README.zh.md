@@ -17,6 +17,9 @@
 <img alt="Python" src="https://img.shields.io/badge/python-3.10%E2%80%933.13-3776ab">
 </p>
 
+<img src="assets/hero.gif" alt="mlx-indextts generating speech in a terminal" width="760">
+<br><sub>M3 Max 上真实运行，虚拟环境里没有安装 PyTorch；中文句子用 <code>voice.wav</code> 的音色读出（GIF 里听不到声音）。录制脚本：<code>promo/hero.tape</code>。</sub>
+
 </div>
 
 ---

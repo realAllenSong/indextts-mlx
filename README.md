@@ -17,6 +17,9 @@ One 2.4 GB model download, and no PyTorch, torchaudio, Transformers or librosa a
 <img alt="Python" src="https://img.shields.io/badge/python-3.10%E2%80%933.13-3776ab">
 </p>
 
+<img src="assets/hero.gif" alt="mlx-indextts generating speech in a terminal" width="760">
+<br><sub>Real run on an M3 Max in a clean virtualenv without PyTorch; the Chinese sentence is spoken in the voice of <code>voice.wav</code> (audio is not shown in a GIF). Recorded with <code>promo/hero.tape</code>.</sub>
+
 </div>
 
 ---

@@ -23,3 +23,5 @@ dist/
 *.mp3
 *.flac
 *.log
+models/
+outputs/
